@@ -50,7 +50,7 @@ jobs:
     runs-on: ubuntu-latest
     env:
       # renovate: datasource=github-releases depName=hashicorp/terraform
-      TERRAFORM_VERSION: 1.17.2
+      TERRAFORM_VERSION: 1.17.3
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
@@ -83,7 +83,7 @@ jobs:
         cli: [terraform, opentofu]
     env:
       # renovate: datasource=github-releases depName=hashicorp/terraform
-      TERRAFORM_VERSION: 1.17.2
+      TERRAFORM_VERSION: 1.17.3
       # renovate: datasource=github-releases depName=opentofu/opentofu
       TOFU_VERSION: 1.13.10
     steps:
