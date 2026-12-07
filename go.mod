@@ -1,6 +1,6 @@
 module github.com/nxt-fwd/terraform-provider-kinde
 
-go 1.26.0
+go 1.26.10
 
 toolchain go1.27.4
 
@@ -10,7 +10,7 @@ require (
 	github.com/hashicorp/terraform-plugin-go v0.31.0
 	github.com/hashicorp/terraform-plugin-log v0.11.0
 	github.com/hashicorp/terraform-plugin-testing v1.16.0
-	github.com/kinde-oss/kinde-go v0.3.0
+	github.com/kinde-oss/kinde-go v0.4.0
 	github.com/nyaruka/phonenumbers/v2 v2.1.0
 	github.com/ogen-go/ogen v1.25.0
 	golang.org/x/oauth2 v0.38.0
