@@ -11,7 +11,7 @@ require (
 	github.com/hashicorp/terraform-plugin-log v0.11.0
 	github.com/hashicorp/terraform-plugin-testing v1.16.0
 	github.com/kinde-oss/kinde-go v0.4.0
-	github.com/nyaruka/phonenumbers/v2 v2.1.1
+	github.com/nyaruka/phonenumbers/v2 v2.1.2
 	github.com/ogen-go/ogen v1.27.0
 	golang.org/x/oauth2 v0.38.0
 )
